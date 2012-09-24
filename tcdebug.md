@@ -1,0 +1,1 @@
+  TextcubeDebug 로 이동

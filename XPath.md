@@ -1,0 +1,3 @@
+* Eolin.PHP.Core.php:class XMLStruct
+
+* 기존의 XMLStruct가 ...
