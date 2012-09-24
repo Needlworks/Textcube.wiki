@@ -68,10 +68,10 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
  * [[WPI 패키지 제작 방법|WPI]]
 
  * [[개발 참고 문서|devReference]] 디버깅 가이드, 전역 변수 안내 및 blog/userid 안내를 포함합니다.
- * [http://docs.google.com/View?id=dgc24tzr_136ckbg4ngn 플러그 인 개발자를 위한 텍스트큐브 1.8 안내]
- * [http://docs.google.com/View?id=dgc24tzr_138hhfbmwdg 스킨 디자이너를 위한 텍스트큐브 1.8 안내]
- * [http://docs.google.com/View?id=dgc24tzr_137gr9xpdfb 서버 관리자 및 서비스 운영자를 위한 텍스트큐브 1.8 안내]
- * [http://docs.google.com/View?id=dgc24tzr_140c9wz6nc5 텍스트 큐브 코어 및 커스터마이징에 취미가 있는 분을 위한 텍스트큐브 1.8 개발 노트]
+ * [[플러그 인 개발자를 위한 텍스트큐브 1.8 안내|http://docs.google.com/View?id=dgc24tzr_136ckbg4ngn]]
+ * [[스킨 디자이너를 위한 텍스트큐브 1.8 안내|http://docs.google.com/View?id=dgc24tzr_138hhfbmwdg]]
+ * [[서버 관리자 및 서비스 운영자를 위한 텍스트큐브 1.8 안내|http://docs.google.com/View?id=dgc24tzr_137gr9xpdfb]]
+ * [[텍스트 큐브 코어 및 커스터마이징에 취미가 있는 분을 위한 텍스트큐브 1.8 개발 노트|http://docs.google.com/View?id=dgc24tzr_140c9wz6nc5]]
 
  * [[동작 요구 사항 / 권장 사양|requirements]]
  * [[1.7 설치및 업그레이드 시 주의사항|textcube1.7/attentionOnInstallation]]
@@ -81,15 +81,15 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
  * [[리소스 첨부 페이지|resources]]
 
 ### Textcube 스킨 / 플러그인 및 사용 도움말 관련 문서
- * [http://help.tattertools.com 태터툴즈/텍스트큐브 온라인 매뉴얼 위키]
- * [http://manual.tattersite.com/ 관리자 화면 인터랙티브 사용 매뉴얼]
- * [http://www.tattertools.com/ko/skin/skinmanual.php 스킨 제작 매뉴얼]
+ * [[태터툴즈/텍스트큐브 온라인 매뉴얼 위키|http://help.tattertools.com]]
+ * [[관리자 화면 인터랙티브 사용 매뉴얼|http://manual.tattersite.com/]]
+ * [[스킨 제작 매뉴얼|http://www.tattertools.com/ko/skin/skinmanual.php]]
 
 ## 관련 링크
- * [http://notice.textcube.org/ko 텍스트큐브 공지 블로그]
- * [http://www.needlworks.org Needlworks]
- * [http://blog.needlworks.org Needlworks 블로그]
- * [http://forum.tattersite.com/ko Tatter Network Foundation/태터앤프렌즈 포럼]
+ * [[텍스트큐브 공지 블로그|http://notice.textcube.org/ko]]
+ * [[Needlworks|http://www.needlworks.org]]
+ * [[Needlworks 블로그|http://blog.needlworks.org]]
+ * [[Tatter Network Foundation/태터앤프렌즈 포럼|http://forum.tattersite.com/ko]]
 
 ## 개발코드 Export 방법
 텍스트큐브의 최신 코드는 2012년 9월 24일부터 git을 통하여 github에서 내려 받으실 수 있습니다. 그 이전에는 [Trac 기반의 기존 개발 사이트] 에서 mercurial 및 subversion 기반으로 개발이 진행되었습니다. 과거의 기록도 github에서 확인할 수 있습니다만, 역사적인 이유로 기존의 사이트도 보존하고 있습니다.
