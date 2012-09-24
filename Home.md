@@ -49,12 +49,12 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
  * [텍스트큐브 1.7 안내문서](http://www.textcube.org/center/entry/textcube-1-7-sneak-peak)
 
 ### Textcube 코드 관련 문서
- * [wiki:ttng 텍스트큐브 2 요건 정리 페이지]
- * [wiki:ticketProcess Ticket 처리절차]
- * [wiki:codingGuideline 코딩 가이드라인]
- * [wiki:SkinDocs 스킨]
-  * [wiki:replacer 스킨 태그 정리]
-  * [wiki:skinpredefined 정의스타일]
+ * [[텍스트큐브 2 요건 정리 페이지|ttng]]
+ * [[Ticket 처리절차|ticketProcess]]
+ * [wiki:codingGuideline 코딩 가이드라인]]
+ * [[스킨|SkinDocs]]
+  * [[스킨 태그 정리|replacer]]
+  * [[정의스타일|skinpredefined]]
   * [wiki:replacer1.0 Tattertools 1.0 스킨 규격 (과거버전)]
   * [wiki:skinWysiwyg 에디터에 스킨 스타일 반영을 위한 wysiwyg.css 파일 설명]
   * [wiki:skin/index_xml 스킨 정보 파일 설명]
