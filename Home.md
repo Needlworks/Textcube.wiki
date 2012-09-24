@@ -95,36 +95,7 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
  * [http://blog.needlworks.org Needlworks 블로그]
  * [http://forum.tattersite.com/ko Tatter Network Foundation/태터앤프렌즈 포럼]
 
-== 개발코드 Export 방법 ==
+## 개발코드 Export 방법
+텍스트큐브의 최신 코드는 2012년 9월 24일부터 git을 통하여 github에서 내려 받으실 수 있습니다. 그 이전에는 [Trac 기반의 기존 개발 사이트] 에서 mercurial 및 subversion 기반으로 개발이 진행되었습니다. 과거의 기록도 github에서 확인할 수 있습니다만, 역사적인 이유로 기존의 사이트도 보존하고 있습니다.
 
-텍스트큐브의 가장 최신 작업본은 [http://mercurial.selenic.com/ Mercurial]을 이용하여 관리됩니다. Windows의 경우 TortoiseHg를 이용하시면 편리하며, Linux/Mac은 커맨드라인 명령어를 이용하시는 것이 좋습니다. 자세한 사용법은 [wiki:UsingMercurial 안내 문서]를 참고하세요.
-
-Mercurial이 Subversion에 비해 사용법은 다소 복잡할 수 있지만, 분산형 버전 관리 시스템으로서 텍스트큐브의 공식 소스코드와 동기화를 꾸준히 유지하면서 자신만의 패치를 이력 관리할 수 있는 장점이 있습니다. 특히 텍스트큐브를 customize하는 서비스 개발자분들은 편리하게 이용하실 수 있습니다.
-
-텍스트큐브와 관련된 소스코드들은 앞으로 http://dev.textcube.org/hg 페이지를 통해 접근하실 수 있습니다.
-
- * 읽기 전용으로 받는 방법[[br]]
-   `hg clone http://dev.textcube.org/hg/main`
-
- * push 가능한 개발자용으로 받는 방법 (커미터 계정 필요)[[br]]
-   `hg clone https://dev.textcube.org/hg/main`
-
-※ 처음 clone할 때 텍스트큐브의 모든 이력 정보를 가져와야 하므로 다소 시간이 오래 걸립니다.
-
-== 개발코드 Export 방법 (예전) ==
-
-더 이상 사용되지 않는 Subversion 저장소도 이력 보존을 위해 읽기 전용으로 제공됩니다. 새로운 업데이트는 이루어지지 않습니다.
-
- * Textcube trunk [[br]]
-   http://dev.textcube.org/svn/trunk 에 위치합니다.[[br]]
-   `% svn checkout http://dev.textcube.org/svn/trunk` 명령어를 통해서 checkout 가능합니다.[[br]]
-   `% svn export http://dev.textcube.org/svn/trunk` 명령어를 통해서 export 가능합니다.
-
- * Textcube sandbox [[br]]
-   http://dev.textcube.org/svn/sandbox 에 위치합니다.[[br]]
-   `% svn checkout http://dev.textcube.org/svn/sandbox` 명령어를 통해서 checkout 가능합니다.[[br]]
-   `% svn export http://dev.textcube.org/svn/sandbox` 명령어를 통해서 export 가능합니다.
-
- * [wiki:WhatIsSandbox SandBox? 개발트리란 무엇입니까?]
-
-( [[i18n(en)]]If you want general information about textcube, visit [http://www.textcube.com (http://www.textcube.org)]. [[i18n(,ko)]]일반적인 텍스트큐브 사용에 대한 정보나 문의는 [http://www.textcube.org 텍스트큐브 홈페이지 (http://www.textcube.org)]를 방문하십시오.[[i18n]] )
+일반적인 텍스트큐브 사용에 대한 정보나 문의는 [텍스트큐브 홈페이지 (http://www.textcube.org)](http://www.textcube.org) 를 방문하십시오.
