@@ -56,7 +56,7 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
   * [[스킨 태그 정리|replacer]]
   * [[정의스타일|skinpredefined]]
   * [[Tattertools 1.0 스킨 규격 (과거버전)|replacer1.0]]
-  * [[에디터에 스킨 스타일 반영을 위한 wysiwyg.css 파일 설명|skinWysiwyg]
+  * [[에디터에 스킨 스타일 반영을 위한 wysiwyg.css 파일 설명|skinWysiwyg]]
   * [[스킨 정보 파일 설명|skin/index_xml]]
   * [[스킨 체크 리스트|http://retro.tattertools.com/ko/SkinManual/skinCheckList.html]]
  * [[플러그인|PluginDocs]]
