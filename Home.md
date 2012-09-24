@@ -51,34 +51,34 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
 ### Textcube 코드 관련 문서
  * [[텍스트큐브 2 요건 정리 페이지|ttng]]
  * [[Ticket 처리절차|ticketProcess]]
- * [wiki:codingGuideline 코딩 가이드라인]]
+ * [[코딩 가이드라인|codingGuideline]]
  * [[스킨|SkinDocs]]
   * [[스킨 태그 정리|replacer]]
   * [[정의스타일|skinpredefined]]
-  * [wiki:replacer1.0 Tattertools 1.0 스킨 규격 (과거버전)]
-  * [wiki:skinWysiwyg 에디터에 스킨 스타일 반영을 위한 wysiwyg.css 파일 설명]
-  * [wiki:skin/index_xml 스킨 정보 파일 설명]
-  * [http://retro.tattertools.com/ko/SkinManual/skinCheckList.html 스킨 체크 리스트]
- * [wiki:PluginDocs 플러그인]
-  * [wiki:PluginIntroduction 플러그인 만들기] 
-  * [wiki:pluginSpec 플러그인 스펙]
-  * [wiki:pluginEvents 플러그인 이벤트 정리]
- * [wiki:TTXML TTXML 백업 형식]
- * [wiki:EolinAPI 이올린 API 스펙]
- * [wiki:WPI WPI 패키지 제작 방법]
+  * [[Tattertools 1.0 스킨 규격 (과거버전)|replacer1.0]]
+  * [[에디터에 스킨 스타일 반영을 위한 wysiwyg.css 파일 설명|skinWysiwyg]
+  * [[스킨 정보 파일 설명|skin/index_xml]]
+  * [[스킨 체크 리스트|http://retro.tattertools.com/ko/SkinManual/skinCheckList.html]]
+ * [[플러그인|PluginDocs]]
+  * [[플러그인 만들기|PluginIntroduction]] 
+  * [[플러그인 스펙|pluginSpec]]
+  * [[플러그인 이벤트 정리|pluginEvents]]
+ * [[TTXML 백업 형식|TTXML]]
+ * [[이올린 API 스펙|EolinAPI]]
+ * [[WPI 패키지 제작 방법|WPI]]
 
- * [wiki:devReference 개발 참고 문서] 디버깅 가이드, 전역 변수 안내 및 blog/userid 안내를 포함합니다.
+ * [[개발 참고 문서|devReference]] 디버깅 가이드, 전역 변수 안내 및 blog/userid 안내를 포함합니다.
  * [http://docs.google.com/View?id=dgc24tzr_136ckbg4ngn 플러그 인 개발자를 위한 텍스트큐브 1.8 안내]
  * [http://docs.google.com/View?id=dgc24tzr_138hhfbmwdg 스킨 디자이너를 위한 텍스트큐브 1.8 안내]
  * [http://docs.google.com/View?id=dgc24tzr_137gr9xpdfb 서버 관리자 및 서비스 운영자를 위한 텍스트큐브 1.8 안내]
  * [http://docs.google.com/View?id=dgc24tzr_140c9wz6nc5 텍스트 큐브 코어 및 커스터마이징에 취미가 있는 분을 위한 텍스트큐브 1.8 개발 노트]
 
- * [wiki:requirements 동작 요구 사항 / 권장 사양]
- * [wiki:textcube1.7/attentionOnInstallation 1.7 설치및 업그레이드 시 주의사항]
- * [wiki:configOptions config로 제어 가능한 명령] - 기본적으로 설정되지 않지만 설치 후 루트 디렉토리의 config.php에서 옵션으로 동작 여부를 결정하거나 수정할 수 있는 설정들입니다.
- * [wiki:shortCutList] 지원하는 단축키 목록
+ * [[동작 요구 사항 / 권장 사양|requirements]]
+ * [[1.7 설치및 업그레이드 시 주의사항|textcube1.7/attentionOnInstallation]]
+ * [[config로 제어 가능한 명령|configOptions]] - 기본적으로 설정되지 않지만 설치 후 루트 디렉토리의 config.php에서 옵션으로 동작 여부를 결정하거나 수정할 수 있는 설정들입니다.
+ * [[지원하는 단축키 목록|shortCutList]]
 
- * [wiki:resources 리소스 첨부 페이지]
+ * [[리소스 첨부 페이지|resources]]
 
 ### Textcube 스킨 / 플러그인 및 사용 도움말 관련 문서
  * [http://help.tattertools.com 태터툴즈/텍스트큐브 온라인 매뉴얼 위키]
