@@ -14,22 +14,22 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
 ### 기본 패키지
 기본 패키지에는 텍스트큐브 코어와 함께 동작하는 필수적인 플러그인만이 포함되어 있습니다. 기본 패키지의 경우 모든 플러그인을 Needlworks가 관리합니다.
  * PHP 5.2 이상
-  * [http://download.textcube.org/textcube-1.8-latest-core.tar.gz 텍스트큐브 1.8.6 (안정버전,tar.gz)]
-  * [http://download.textcube.org/textcube-1.8-latest-core.zip 텍스트큐브 1.8.6 (안정버전,zip)]
+  * [텍스트큐브 1.8.6 (안정버전,tar.gz)](http://download.textcube.org/textcube-1.8-latest-core.tar.gz)
+  * [텍스트큐브 1.8.6 (안정버전,zip)](http://download.textcube.org/textcube-1.8-latest-core.zip)
  * PHP 4.3 이상
-  * [http://download.textcube.org/textcube-1.7-latest-core.tar.gz 텍스트큐브 1.7.8 (안정버전,tar.gz)]
-  * [http://download.textcube.org/textcube-1.7-latest-core.zip 텍스트큐브 1.7.8 (안정버전,zip)]
+  * [텍스트큐브 1.7.8 (안정버전,tar.gz)](http://download.textcube.org/textcube-1.7-latest-core.tar.gz)
+  * [텍스트큐브 1.7.8 (안정버전,zip)](http://download.textcube.org/textcube-1.7-latest-core.zip)
 
 ### 확장 패키지
 확장 패키지의 경우 텍스트큐브의 동작을 도와주는 TNF의 많은 플러그인들이 함께 포함되어 있습니다. 기본 패키지에는 포함되지 않았지만 확장 패키지에 포함되는 플러그인의 경우에는 각 플러그인의 제작자 분들이 업데이트를 맡고 있습니다.
 
  * PHP 5.2 이상
-  * [http://download.textcube.org/textcube-1.8-latest-expansion.tar.gz 텍스트큐브 1.8.6 (안정버전,tar.gz)]
-  * [http://download.textcube.org/textcube-1.8-latest-expansion.zip 텍스트큐브 1.8.6 (안정버전,zip)]
+  * [텍스트큐브 1.8.6 (안정버전,tar.gz)](http://download.textcube.org/textcube-1.8-latest-expansion.tar.gz)
+  * [텍스트큐브 1.8.6 (안정버전,zip)](http://download.textcube.org/textcube-1.8-latest-expansion.zip)
 
  * PHP 4.3 이상
-  * [http://download.textcube.org/textcube-1.7-latest-expansion.tar.gz 텍스트큐브 1.7.8 (안정버전,tar.gz)]
-  * [http://download.textcube.org/textcube-1.7-latest-expansion.zip 텍스트큐브 1.7.8 (안정버전,zip)]
+  * [텍스트큐브 1.7.8 (안정버전,tar.gz)]([http://download.textcube.org/textcube-1.7-latest-expansion.tar.gz)
+  * [텍스트큐브 1.7.8 (안정버전,zip)](http://download.textcube.org/textcube-1.7-latest-expansion.zip)
 
 ### nightly build
 하루 단위로 패키징되는 텍스트큐브 개발버전의 경우 [ftp://ftp.textcube.org/nightly/ 텍스트큐브 FTP의 nightly build 저장소]에서 받으실 수 있습니다. nightly build는 한국 시간으로 새벽 5시에 자동으로 패키징됩니다.
