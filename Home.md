@@ -32,7 +32,7 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
   * [텍스트큐브 1.7.8 (안정버전,zip)](http://download.textcube.org/textcube-1.7-latest-expansion.zip)
 
 ### nightly build
-하루 단위로 패키징되는 텍스트큐브 개발버전의 경우 [ftp://ftp.textcube.org/nightly/ 텍스트큐브 FTP의 nightly build 저장소]에서 받으실 수 있습니다. nightly build는 한국 시간으로 새벽 5시에 자동으로 패키징됩니다.
+하루 단위로 패키징되는 텍스트큐브 개발버전의 경우 [텍스트큐브 FTP의 nightly build 저장소](ftp://ftp.textcube.org/nightly/) 에서 받으실 수 있습니다. nightly build는 한국 시간으로 새벽 5시에 자동으로 패키징됩니다.
  
 ## 프로젝트 참여방법
  * ["TNF 포럼"](http://forum.tattersite.com/ko) 에서 기능 추가 및 개선 제안, 버그 보고 및 diff 제출을 할 수 있습니다. 많은 기여를 하셨고 지속적인 활동이 가능하신 분들의 경우 reporter 권한을 받아 이 곳에 바로 티켓 등록을 할 수 있습니다. 개발 소스에 직접적으로 큰 기여를 하시는 경우 Needlworks 및 커미터들간의 회의를 거쳐 커미터가 되며, 이후 메인 소스에 직접 접근하여 개발에 참여할 수 있습니다.
