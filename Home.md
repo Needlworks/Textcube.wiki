@@ -40,17 +40,13 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
 
 
 ## 프로젝트 현재상태
- * [http://dev.textcube.org/roadmap 프로젝트 전체 Roadmap 보기]
- * [report:6 등록된 전체 Ticket 보기]
-
- * [milestone:1.8 v1.8 Roadmap 보기]
- * [http://dev.textcube.org/query?status=new&status=assigned&status=reopened&status=closed&version=1.8&order=priority v1.8 전체 Ticket 보기]
-
- * [milestone:2.0 v2.0 Roadmap 보기]
- * [http://dev.textcube.org/query?status=new&status=assigned&status=reopened&status=closed&version=2.0&order=priority v2.0 전체 Ticket 보기]
+ * [프로젝트 전체 Roadmap 보기](https://github.com/Needlworks/Textcube/issues/milestones)
+ * [v1.9.0 전체 Ticket 보기](https://github.com/Needlworks/Textcube/issues?milestone=42)
+ * [v2.0 전체 Ticket 보기](https://github.com/Needlworks/Textcube/issues?milestone=10)
 
 ## 프로젝트 관련문서
- * [http://www.textcube.org/center/entry/textcube-1-7-sneak-peak 텍스트큐브 1.7 안내문서]
+ * [텍스트큐브 1.8 안내문서](http://www.textcube.org/center/entry/textcube-1-8-sneak-peak)
+ * [텍스트큐브 1.7 안내문서](http://www.textcube.org/center/entry/textcube-1-7-sneak-peak)
 
 ### Textcube 코드 관련 문서
  * [wiki:ttng 텍스트큐브 2 요건 정리 페이지]
