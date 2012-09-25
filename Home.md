@@ -3,7 +3,7 @@
 dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 [GPL](http://www.gnu.org/licenses/gpl.html)로 배포되는 텍스트큐브의 개발과 관련된 모든 소스 변경사항이 진행/기록되는 사이트입니다.
 
 이 곳에서는 [Needlworks/TNF](http://www.needlworks.org) 팀이 개발중인 텍스트큐브 소스트리를 내려받으실 수 있으며, 버그의 신고, 버그 수정 과정 등을 확인할 수 있습니다. Textcube 의 개발에 참여하시고 싶거나, 매뉴얼 작성, 사용자지원 등의 공헌을 하시고자 하는 모든 분들을 환영합니다. Textcube 와 스킨/플러그인의 다운로드 및 각종 문의는 텍스트큐브의 공식 배포사이트인 [http://www.textcube.org](http://www.textcube.org) 을 참고하시기 바랍니다. 
-[[_TOC_]]
+
 ## 최근 뉴스
  * (2012.9.25) 텍스트큐브 저장소를 github으로 이전하였습니다.
  * (2011.4.26) 텍스트큐브 1.8.6을 발표하였습니다.
