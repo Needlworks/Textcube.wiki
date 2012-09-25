@@ -1,7 +1,7 @@
-* [wiki:skinpredefined 정의스타일]
-* [wiki:replacer1.0 Tattertools 1.0 스킨 규격]
-* [wiki:skinWysiwyg 에디터에 스킨 스타일 반영을 위한 wysiwyg.css 파일 설명]
-* [wiki:skin/index_xml 스킨 정보 파일 설명]
+* [[정의스타일|skinpredefined]]
+* [[Tattertools 1.0 스킨 규격|replacer1.0]]
+* [[에디터에 스킨 스타일 반영을 위한 wysiwyg.css 파일 설명|skinWysiwyg]]
+* [[스킨 정보 파일 설명|skin/index_xml]]
 
 *Textcube 1.8 기준 치환자*
 
