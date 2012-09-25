@@ -24,7 +24,7 @@
 
 # 설명
 <plugin>은 플러그인 xml의 내용의 시작과 끝을 의미합니다. 
-* <title> : 플러그인의 이름입니다. 현재 사용중인 언어에 따라 해당되는 언어의 값이 [관리자 메뉴의 플러그인 표시창](http://help.tattertools.com/ko/Textcube/Menu/plugin/plugin)에 표시됩니다.
+* '<title>' : 플러그인의 이름입니다. 현재 사용중인 언어에 따라 해당되는 언어의 값이 [관리자 메뉴의 플러그인 표시창](http://help.tattertools.com/ko/Textcube/Menu/plugin/plugin)에 표시됩니다.
 * <link> : 플러그인 설명때 출력되는 링크입니다. 일반적으로 플러그인을 배포하는 웹사이트나 블로그의 주소, 또는 저자의 웹페이지 주소입니다.
 * <version> : 플러그인의 버전을 의미합니다. 번호가 높을수록 최신 버전입니다.
 * <description> : 플러그인의 설명입니다. [관리자 메뉴의 플러그인 표시창](http://help.tattertools.com/ko/Textcube/Menu/plugin/plugin)에서 '자세히 보기' 나 '환경설정'을 눌렀을 때 볼 수 있습니다.
