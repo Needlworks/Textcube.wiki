@@ -12,19 +12,20 @@
 
 # 목차
 * 처음 플러그인을 제작하시려는 분들께서는 각 문서의 첫 단락인 '기본 개념' 과 '예제 : Hello World!' 를 우선적으로 참조하시기 바랍니다.
+
 1. [[플러그인 드라이버- index.xml|PluginDriver]]
-1. [[플러그인 코드 - index.php|PluginCode]]
-1. [[플러그인 이벤트란?|PluginEvent]]
-1. [[플러그인을 위한 스킨 치환자와 가상 치환자들|PluginTag]]
-1. [[플러그인용 환경설정과 API|PluginConfig]]
-1. [[사이드바 플러그인 만들기|PluginSidebar]]
-1. [[표지 플러그인 만들기|PluginCover]]
-1. [[관리자 화면 센터에서 사용할 수 있는 위젯 플러그인 만들기|PluginCenter]]
-1. [[플러그인으로 관리자 화면에 메뉴 만들기|PluginAdmin]]
-1. [[플러그인 고유의 URL을 할당하여 팝업이나 페이지를 만들기|PluginURLbinding]]
-1. [[플러그인 고유의 데이터를 저장하는 테이블 생성과 API, 관리|PluginDBHandle]]
-1. [[플러그인 국제화 및 다국어 지원 확장|PluginI18n]]
+2. [[플러그인 코드 - index.php|PluginCode]]
+3. [[플러그인 이벤트란?|PluginEvent]]
+4. [[플러그인을 위한 스킨 치환자와 가상 치환자들|PluginTag]]
+5. [[플러그인용 환경설정과 API|PluginConfig]]
+6. [[사이드바 플러그인 만들기|PluginSidebar]]
+7. [[표지 플러그인 만들기|PluginCover]]
+8. [[관리자 화면 센터에서 사용할 수 있는 위젯 플러그인 만들기|PluginCenter]]
+9. [[플러그인으로 관리자 화면에 메뉴 만들기|PluginAdmin]]
+10. [[플러그인 고유의 URL을 할당하여 팝업이나 페이지를 만들기|PluginURLbinding]]
+11. [[플러그인 고유의 데이터를 저장하는 테이블 생성과 API, 관리|PluginDBHandle]]
+12. [[플러그인 국제화 및 다국어 지원 확장|PluginI18n]]
 
 * 아래는 텍스트큐브의 코드 중 플러그인 작성시 도움이 되는 부분들입니다.
-1. [wiki:AccessControlSystem 접근 제어 시스템 (Access Control Objects)]
-1. [wiki:EntityTag Etag (브라우저 캐시 사용)]
+1. [[접근 제어 시스템 (Access Control Objects)|AccessControlSystem]]
+2. [[Etag (브라우저 캐시 사용)|EntityTag]]
