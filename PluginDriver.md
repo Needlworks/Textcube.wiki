@@ -1,5 +1,3 @@
-[[PageOutline(2-3,목차,pullout)]]
-
  플러그인의 특정 함수가 어느 시점에 어떤 인자를 받아 어떠한 값을 되돌려주는가를 지시하는 것이 드라이버 파일인 index.xml입니다. index.xml은 xml형식을 따르고 있습니다.[[BR]]
 # 기본 개념
 ## 예제 : Hello World 플러그인
