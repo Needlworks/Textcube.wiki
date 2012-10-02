@@ -1,8 +1,6 @@
-[[PageOutline(2-3,목차,pullout)]]
-[[PageOutline(2-3,목차,inline)]]
 
 # 디버깅 관련 가이드
-* TextcubeDebug  디버깅 관련 컴포넌트 사용법을 참조하세요.
+* [[TextcubeDebug]]  디버깅 관련 컴포넌트 사용법을 참조하세요.
 
 # Global Variables
 
@@ -42,7 +40,7 @@
 * ContribSources 외부 라이브러리 사용에 대한 내용을 기술합니다
 
 # 접근 제어 시스템
-* AccessControlSystem Textcube가 가지고 있는 접근 권한 방법에 대한 설명을 기술 한다.
+* [[AccessControlSystem]] Textcube가 가지고 있는 접근 권한 방법에 대한 설명을 기술 한다.
 
 # OpenID
 * OpenidDeployment OpenID를 도입하면서 추가된 내용을 기술합니다.
