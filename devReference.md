@@ -1,4 +1,3 @@
-
 # 디버깅 관련 가이드
 * [[TextcubeDebug]]  디버깅 관련 컴포넌트 사용법을 참조하세요.
 
@@ -34,28 +33,28 @@
 를 사용하여 얻을 수 있습니다. 1.1까지 주로 사용되었던 전역변수인 $owner는 Textcube 1.5에서도 호환성 유지를 위하여 제공되지만 차후 deprecated될 예정입니다. 따라서 플러그인이나 소스에서는 위의 함수를 이용하시기 바랍니다.
 
 # skin hotfix
-* SkinHotfix 스킨제작자가 넣지 않은 내용을 추가/수정합니다.
+* [[SkinHotfix]] 스킨제작자가 넣지 않은 내용을 추가/수정합니다.
 
 # 외부 라이브러리
-* ContribSources 외부 라이브러리 사용에 대한 내용을 기술합니다
+* [[ContribSources]] 외부 라이브러리 사용에 대한 내용을 기술합니다
 
 # 접근 제어 시스템
 * [[AccessControlSystem]] Textcube가 가지고 있는 접근 권한 방법에 대한 설명을 기술 한다.
 
 # OpenID
-* OpenidDeployment OpenID를 도입하면서 추가된 내용을 기술합니다.
+* [[OpenidDeployment]] OpenID를 도입하면서 추가된 내용을 기술합니다.
 
 # Microformat
-* MicroformatDeployment 마이크로포맷을 기존 스킨에 적용하는 방법을 기술합니다.
+* [[MicroformatDeployment]] 마이크로포맷을 기존 스킨에 적용하는 방법을 기술합니다.
 
 # 작은 트랜잭션 관리
-* SmallTransaction 하나의 세션안에서 트랜잭션을 만들고 여러 URL을 뛰어다니는 경우에 사용하기 위한 방법을 기술합니다.
+* [[SmallTransaction]] 하나의 세션안에서 트랜잭션을 만들고 여러 URL을 뛰어다니는 경우에 사용하기 위한 방법을 기술합니다.
 
 # 세션 관리
-* SessionManagement Textcube가 사용하는 손님세션, 등록 사용자 세션, 오픈아이디 세션에 대해 기술합니다.
+* [[SessionManagement]] Textcube가 사용하는 손님세션, 등록 사용자 세션, 오픈아이디 세션에 대해 기술합니다.
 
 # Etag
-* EntityTag Etag와 Modified 정보를 이용한 전송량 최소화
+* [[EntityTag]] Etag와 Modified 정보를 이용한 전송량 최소화
 
 # Textcube API
-* TextcubeAPI 텍스트큐브 1.6부터 추가되는 API에 대하여 설명합니다.
+* [[TextcubeAPI]] 텍스트큐브 1.6부터 추가되는 API에 대하여 설명합니다.
