@@ -39,41 +39,36 @@ Hello world 플러그인의 'Hello World!' 문구를 다양하게 바꿀 수 있
       </binding>
   </plugin>
   ```
-	
-환경 설정 패널은 <binding>안에 config 넣어 만들 수 있습니다. 환경 설정 API는 설정값이 올바른지 판단하는 함수를 만들어 데이터 유효성 검사 핸들러인 dataValHandler로 연결해야 합니다.
-* `<window width="_number''" height="''number_">`: 환경 설정 패널의 크기를 결정합니다. 단위는 픽셀입니다.
-* `<fieldset>`: 환경 설정 패널에 표시될 영역을 묶습니다. 같은 종류의 설정 패널을 구획으로 묶기 위하여 사용합니다. legend로 명기하는 설명의 경우 환경설정 패널에 자동으로 표시됩니다.
-* `<field>`: 환경 설정값을 표기합니다. 
-   * name은 환경 변수의 이름입니다. 이후 환경 변수의 키 이름이 됩니다.
-   * type은 변수의 종류입니다. type으로는 text, radio, select, textarea, checkbox를 지원합니다.
-   * size는 입력 필드의 크기입니다.
-   * titledirection은 설명이 앞 또는 뒤 중 어느쪽에 붙는지를 정합니다.
-   * value는 처음 플러그인이 활성화된 직후 환경설정을 열었을 때 보여질 기본값을 정합니다.
-   * `<caption>`: 환경 설정 항목에 대한 설명을 기술합니다.
+  환경 설정 패널은 <binding>안에 config 넣어 만들 수 있습니다. 환경 설정 API는 설정값이 올바른지 판단하는 함수를 만들어 데이터 유효성 검사 핸들러인 dataValHandler로 연결해야 합니다.
+  * `<window width="_number''" height="''number_">`: 환경 설정 패널의 크기를 결정합니다. 단위는 픽셀입니다.
+  * `<fieldset>`: 환경 설정 패널에 표시될 영역을 묶습니다. 같은 종류의 설정 패널을 구획으로 묶기 위하여 사용합니다. legend로 명기하는 설명의 경우 환경설정 패널에 자동으로 표시됩니다.
+  * `<field>`: 환경 설정값을 표기합니다. 
+    * `name`: 환경 변수의 이름입니다. 이후 환경 변수의 키 이름이 됩니다.
+    * `type`: 변수의 종류입니다. type으로는 text, radio, select, textarea, checkbox를 지원합니다.
+    * `size`: 입력 필드의 크기입니다.
+    * `titledirection`: 설명이 앞 또는 뒤 중 어느쪽에 붙는지를 정합니다.
+    * `value`: 처음 플러그인이 활성화된 직후 환경설정을 열었을 때 보여질 기본값을 정합니다.
+    * `<caption>`: 환경 설정 항목에 대한 설명을 기술합니다.
 
 * index.php
   ```php
-   <?php
-   function Helloworld_Show($target) {
+  <?php
+  function Helloworld_Show($target) {
+      requireComponent('Textcube.Function.Setting');   // 버전이 1.6 미만일 경우 requireComponent('Textcube.Function.misc');   
+      $config misc::fetchConfigVal($data);
+      return $target.$config['printStr'];
+  }
+  function Helloworld_Validation($data) {
        requireComponent('Textcube.Function.Setting');   // 버전이 1.6 미만일 경우 requireComponent('Textcube.Function.misc');   
        $config misc::fetchConfigVal($data);
-       return $target.$config['printStr'];
-   }
-   function Helloworld_Validation($data) {
-        requireComponent('Textcube.Function.Setting');   // 버전이 1.6 미만일 경우 requireComponent('Textcube.Function.misc');   
-        $config misc::fetchConfigVal($data);
-        if (empty($config['printStr'])) return "문자열이 없습니다";
-        return true; 
-   }
-   ?>
+       if (empty($config['printStr'])) return "문자열이 없습니다";
+       return true; 
+  }
+  ?>
   ```
-	
-Helloworld_Validation 함수는 데이터 무결성을 체크하는 핸들러입니다. 첫번째 줄은 환경 변수를 읽어오기 위한 컴포넌트를 부르는 부분이고, 두번째 줄은 현재 플러그인의 환경변수를 xml형태의 $data에서 읽어와서 $config에 넣는 역할을 합니다. 이 함수에서 환경 설정 변수가 제대로 설정 되었는지, 타입, 값의 범위등을 체크합니다. 만약 모든 설정 값이 정상적이면 true를 돌리면 되고, 그렇지 않은 경우 에러 메세지를 출력하면 됩니다.
-
-변수의 타입이나 값을 체크하기 위하여 텍스트큐브는 Validator class를 지원합니다. PHP의 명령이 부족하거나, 자체적으로 구현하는 부담을 덜기 위해서는 Validator class를 활용하기를 권장합니다.
-
-Helloworld_Show 함수는 이전의 예제들과 형태가 같습니다. 단, 출력하는 문자열을 환경 설정 값에서 읽어와서 출력한다는 점이 다릅니다.
-
+  `Helloworld_Validation()` 함수는 데이터 무결성을 체크하는 핸들러입니다. 첫번째 줄은 환경 변수를 읽어오기 위한 컴포넌트를 부르는 부분이고, 두번째 줄은 현재 플러그인의 환경변수를 xml형태의 `$data`에서 읽어와서 `$config`에 넣는 역할을 합니다. 이 함수에서 환경 설정 변수가 제대로 설정 되었는지, 타입, 값의 범위등을 체크합니다. 만약 모든 설정 값이 정상적이면 true를 돌리면 되고, 그렇지 않은 경우 에러 메세지를 출력하면 됩니다.  
+  변수의 타입이나 값을 체크하기 위하여 텍스트큐브는 Validator class를 지원합니다. PHP의 명령이 부족하거나, 자체적으로 구현하는 부담을 덜기 위해서는 Validator class를 활용하기를 권장합니다.  
+  `Helloworld_Show()` 함수는 이전의 예제들과 형태가 같습니다. 단, 출력하는 문자열을 환경 설정 값에서 읽어와서 출력한다는 점이 다릅니다.
 
 ## 예제 : 기념일 플러그인
 * index.xml
