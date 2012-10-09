@@ -47,6 +47,7 @@
           <tag name="HelloWorld" handler="Helloworld_Show2" />
      </binding>
 ```
+
 ```php
 <?php
      function Helloworld_Show($target) {
@@ -57,19 +58,19 @@
           return $target.' Hello World~~!';
      }
 ?>
-```	
+```
 결과물로는 스킨의 `[##_HelloWorld_##]`가 있던 자리에 
-```	
+```
 Hello World! Hello World~~!
-```	
+```
 또는
-```	
+```
 Hello World~~!Hello World!
-```	
+```
 가 출력될 것입니다. 하나의 이벤트에 연결된 플러그인의 핸들러 실행 순서는 임의로 지정되므로, 순서에 상관 없도록 제작하여야 합니다.
 
 그러면 위의 플러그인을 수정해 보도록 하겠습니다. 임의로 `Helloworld_Show()`, `Helloworld_Show2()`의 순서로 실행되는 것을 가정하겠습니다. (일반적으로 텍스트큐브 이벤트 핸들러들은 이름의 오름차순으로 정렬되어 실행됩니다.)
-```php	
+```php
 <?php
      function Helloworld_Show($target) {
           return $target.'Hello World!';
@@ -81,7 +82,7 @@ Hello World~~!Hello World!
 ?>
 ```
 `Helloworld_Show2()`에서 `$target`을 지웠습니다. 실행해보면
-```	
+```
 Hello World~~!
 ```
 가 출력될 것입니다. 핸들러들은 이벤트의 결과들을 상속받기 때문에, 위와같이 상속 처리를 해주지 않으면 다른 플러그인의 결과에 영향을 줄 수 있습니다. 그래서 아무것도 하지 않더라도 그 값을 리턴해야 합니다.
