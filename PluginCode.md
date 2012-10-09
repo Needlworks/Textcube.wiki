@@ -1,7 +1,7 @@
 플러그인 모듈이 [[플러그인 드라이버|PluginDriver]]를 해석한 후, 텍스트큐브는 index.xml과 같은 디렉토리에 위치한 index.php를 불러옵니다. 따라서 기본적인 플러그인의 기능은 index.php 안에 구현됩니다.
 
-# 기본 개념
-## 예제: Hello world!
+## 기본 개념
+### 예제: Hello world!
 그러면 [[플러그인 드라이버|PluginDriver]]에서 예를 든 Hello world! 플러그인의 index.php를 간단하게 예로 들어 보겠습니다.
 ```php
 <?php
