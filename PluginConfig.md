@@ -13,7 +13,7 @@
 Hello world 플러그인의 'Hello World!' 문구를 다양하게 바꿀 수 있도록 플러그인을 바꾸어 보겠습니다.
 
 * index.xml
-  ```xml
+```xml
   <?xml version="1.0" encoding="utf-8"?>
   <plugin version="1.0">
       <title xml:lang="ko">안녕 세상아! (기본)</title>
@@ -38,7 +38,7 @@ Hello world 플러그인의 'Hello World!' 문구를 다양하게 바꿀 수 있
          </config>
       </binding>
   </plugin>
-  ```
+```
   환경 설정 패널은 <binding>안에 config 넣어 만들 수 있습니다. 환경 설정 API는 설정값이 올바른지 판단하는 함수를 만들어 데이터 유효성 검사 핸들러인 dataValHandler로 연결해야 합니다.
   * `<window width="_number''" height="''number_">`: 환경 설정 패널의 크기를 결정합니다. 단위는 픽셀입니다.
   * `<fieldset>`: 환경 설정 패널에 표시될 영역을 묶습니다. 같은 종류의 설정 패널을 구획으로 묶기 위하여 사용합니다. legend로 명기하는 설명의 경우 환경설정 패널에 자동으로 표시됩니다.
@@ -51,7 +51,7 @@ Hello world 플러그인의 'Hello World!' 문구를 다양하게 바꿀 수 있
     * `<caption>`: 환경 설정 항목에 대한 설명을 기술합니다.
 
 * index.php
-  ```php
+```php
   <?php
   function Helloworld_Show($target) {
       requireComponent('Textcube.Function.Setting');   // 버전이 1.6 미만일 경우 requireComponent('Textcube.Function.misc');   
@@ -65,14 +65,14 @@ Hello world 플러그인의 'Hello World!' 문구를 다양하게 바꿀 수 있
        return true; 
   }
   ?>
-  ```
+```
   `Helloworld_Validation()` 함수는 데이터 무결성을 체크하는 핸들러입니다. 첫번째 줄은 환경 변수를 읽어오기 위한 컴포넌트를 부르는 부분이고, 두번째 줄은 현재 플러그인의 환경변수를 xml형태의 `$data`에서 읽어와서 `$config`에 넣는 역할을 합니다. 이 함수에서 환경 설정 변수가 제대로 설정 되었는지, 타입, 값의 범위등을 체크합니다. 만약 모든 설정 값이 정상적이면 true를 돌리면 되고, 그렇지 않은 경우 에러 메세지를 출력하면 됩니다.  
   변수의 타입이나 값을 체크하기 위하여 텍스트큐브는 Validator class를 지원합니다. PHP의 명령이 부족하거나, 자체적으로 구현하는 부담을 덜기 위해서는 Validator class를 활용하기를 권장합니다.  
   `Helloworld_Show()` 함수는 이전의 예제들과 형태가 같습니다. 단, 출력하는 문자열을 환경 설정 값에서 읽어와서 출력한다는 점이 다릅니다.
 
 ### 예제: 기념일 플러그인
 * index.xml
-  ```xml
+```xml
   <?xml version="1.0" encoding="utf-8"?>
   <plugin version="1.0">
     <title xml:lang="ko">텍스트큐브 생일 표시</title>
@@ -105,12 +105,12 @@ Hello world 플러그인의 'Hello World!' 문구를 다양하게 바꿀 수 있
         </config>
     </binding>
   </plugin>
-  ```
+```
 	
 지금까지의 예들보다는 복잡해 보입니다만, 알고보면 크게 다르지는 않습니다. 이 플러그인은 [wiki:pluginTag tag] 이벤트를 통하여 동작하는 플러그인입니다. 
 
 * index.php
-  ```php
+```php
   <?php
   function TextcubeBirthday_TextcubeBirthday($target) {
       global $configVal;
@@ -149,7 +149,7 @@ Hello world 플러그인의 'Hello World!' 문구를 다양하게 바꿀 수 있
       return true;
   }
   ?>
-  ```
+```
 
 ## 팁
 ### Manifest Handler
@@ -185,7 +185,7 @@ Hello world 플러그인의 'Hello World!' 문구를 다양하게 바꿀 수 있
 지금까지의 예들보다는 복잡해 보입니다만, 알고보면 크게 다르지는 않습니다. 이 플러그인은 [wiki:pluginTag tag] 이벤트를 통하여 동작하는 플러그인입니다. 
 
 * index.php 안의 manifest handler
-  ```php
+```php
     function TextcubeBirthday_manifest($plugin) {
          ob_start();
     ?>
@@ -208,7 +208,7 @@ Hello world 플러그인의 'Hello World!' 문구를 다양하게 바꿀 수 있
     </config>
     <?php
          return ob_get_clean();
-  ```
+```
 	
 위의 예제는 환경설정 패널로도 가능한 경우만을 예로 들었지만, manifest handler를 사용하면 php에서 파싱한다는 점을 이용하여 패널에 특정 변수 값 ($pluginURL, $pathURL등) 을 응용한 출력이나 설명 예제등을 넣는 것도 가능합니다.
 
