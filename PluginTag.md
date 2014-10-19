@@ -7,7 +7,7 @@ tag 방식은 주로 배너 이미지나 스크립트, 특정 HTML 코드 등을
 ### 예제: Hello World 플러그인
 아래의 예제는 Hello World를 `[##_HelloWorld_##]`에 출력해주는 예제입니다.
 * index.xml
-  ```xml
+```xml
   <?xml version="1.0" encoding="utf-8"?>
   <plugin version="1.0">
     <title xml:lang="ko">안녕 세상아! (기본)</title>
@@ -24,15 +24,15 @@ tag 방식은 주로 배너 이미지나 스크립트, 특정 HTML 코드 등을
          <tag name="HelloWorld" handler="Helloworld_Show" />
     </binding>
   </plugin>
-  ```
+```
 * index.php
-  ```php
+```php
   <?php
        function Helloworld_Show($target) {
             return $target.'Hello World!';
        }
   ?>
-  ```
+```
 
 ## Listener와의 차이점
 이벤트가 발생하는 시점을 파악하여 동작하는 listener 방식과는 달리, tag는 스킨이 출력되는 시점을 기준으로 빈 값, 또는 같은 tag를 정의하였기에 앞서 실행된 플러그인이 리턴한 결과값만을 인자로 보내줍니다. 또한 tag 방식의 플러그인이 동작하기 위해서는 스킨에 해당 치환자가 반드시 존재해야 하며, 존재하지 않는 경우에는 동작하지 않습니다.
