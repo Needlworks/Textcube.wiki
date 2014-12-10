@@ -123,31 +123,37 @@ Trackback날짜를 출력할 때 발생하는 이벤트.
 * $target : 출력될 날짜
 
 아래의 가상 스킨 치환자들은 `$target`만 받습니다.
+
 # SKIN_html_start
 *meta 스킨 치환자*[[br]]
 스킨에 따로 추가하지 않아도 사용가능한 치환자. (태터툴즈에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
+
 # SKIN_head_start
 *meta 스킨 치환자*[[br]]
 스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
+
 # SKIN_head_end
 *meta 스킨 치환자*<br />
 스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
+
 # SKIN_body_start
 *meta 스킨 치환자*[[br]]
 스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
+
 # SKIN_body_end
 *meta 스킨 치환자*[[br]]
 스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
+
 # SKIN_html_end
 *meta 스킨 치환자*[[br]]
 스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
@@ -156,20 +162,28 @@ Trackback날짜를 출력할 때 발생하는 이벤트.
 
 # UpdatingVisitorStatistics
 * UpdatingVisitorStatistics : 방문자 통계 정보 갱신 여부
+
 # ViewRefererURL
 * ViewRefererURL : 리퍼러 로그 URL를 출력할 때
+
 # ViewRSS
 * ViewRSS : RSS 피드를 출력할 때
+
 # SaveFeedItem
 * SaveFeedItem : 리더에서 읽어온 피드를 저장할 때
+
 # AddingComment
 * AddingComment : 댓글 추가 여부
+
 # ModifyingComment
 * ModifyingComment : 댓글 수정 여부
+
 # AddingTrackback
 * AddingTrackback : 트랙백 수신 여부
+
 # AddingRefererLog
 * AddingRefererLog : 리퍼러 로그 추가 여부
+
 # ViewCommenter
 코멘트가 보일때 발생
 * `$target` :
