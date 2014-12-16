@@ -32,3 +32,4 @@
 
 1. [[접근 제어 시스템 (Access Control Objects)|AccessControlSystem]]
 2. [[Etag (브라우저 캐시 사용)|EntityTag]]
+3. [[자바스크립트 형식으로 제공해주는 텍스트큐브 변수들|JavaScriptVariablesFromCore]]
