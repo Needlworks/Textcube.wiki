@@ -279,19 +279,19 @@ http://.../plugin/test 요청시 /plugin/test 이벤트 발생 (blog/plugin/inde
 * $mother : `null`
 * 코드 첨부
 	
-	
-	define('ROOT','../..');
-	$url=isset($_SERVER['REDIRECT_URL'])?$_SERVER['REDIRECT_URL']:$_SERVER['SCRIPT_NAME'];
-	$depth=substr_count(ROOT,'/');
-	if($depth>0){
-		if(ereg("^((/+[^/]+){{$depth}})/*(.*)$",$url,$matches)){
-			$suri['directive']=$matches[1];
-			if($matches[3]!==false)
-				$suri['value']=$matches[3];
-		}else
-			respondNotFoundPage();
-	}else{
-		$suri['directive']='/';
-		$suri['value']=ltrim($url,'/');
-	}
-	
+```
+define('ROOT','../..');
+$url=isset($_SERVER['REDIRECT_URL'])?$_SERVER['REDIRECT_URL']:$_SERVER['SCRIPT_NAME'];
+$depth=substr_count(ROOT,'/');
+if($depth>0){
+    if(ereg("^((/+[^/]+){{$depth}})/*(.*)$",$url,$matches)){
+        $suri['directive']=$matches[1];
+        if($matches[3]!==false)
+            $suri['value']=$matches[3];
+    }else
+        respondNotFoundPage();
+}else{
+    $suri['directive']='/';
+    $suri['value']=ltrim($url,'/');
+}
+```	
