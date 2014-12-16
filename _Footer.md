@@ -1,1 +1,1 @@
-[Front](https://github.com/Needlworks/Textcube/wiki)
+[Source](https://github.com/Needlworks/Textcube) | [Wiki Front](https://github.com/Needlworks/Textcube/wiki) | [Main](http://www.textcube.org) | [Notice](http://notice.textcube.org/ko)
