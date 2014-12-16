@@ -1,0 +1,1 @@
+[Front](https://github.com/Needlworks/Textcube/wiki)
