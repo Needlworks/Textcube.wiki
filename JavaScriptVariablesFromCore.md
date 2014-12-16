@@ -3,7 +3,10 @@
 주의: 텍스트큐브 코어 및 다른 플러그인들의 동작에 영향을 줄 수 있으므로 아래에 언급되는 변수값을 절대 변경하지 마십시오.
 
 ## 1.10
-
-## 1.9
+ * var entryIds : 글이 출력되고 있을 때의 글 id 들. (어레이 타입)
 
 ## 1.8
+ * var servicePath : $context->getProperty('service.path')
+ * var serviceURL : $context->getProperty('uri.service')
+ * var blogURL : $context->getProperty('uri.blog')
+ * var doesHaveOwnership : 로그인 여부
