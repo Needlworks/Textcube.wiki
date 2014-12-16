@@ -13,9 +13,10 @@
 
 # AddPostByBlogAPI
 BlogAPI로 글을 작성할 때 발생하는 이벤트
-||$target||글 번호 (entry ID)||
-||$mother||글 정보를 담은 객체 (Post)||
-||비고||-||
+
+$target|$mother| 비고
+-------|-------|-----
+글 번호 (entry ID)|글 정보를 담은 객체 (Post)| -
 
 # DeletePostByBlogAPI
 BlogAPI로 글을 삭제할 때 발생하는 이벤트
