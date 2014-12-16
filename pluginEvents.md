@@ -289,7 +289,7 @@ if($depth>0){
         if($matches[3]!==false)
             $suri['value']=$matches[3];
     }else
-        respondNotFoundPage();
+        Respond::NotFoundPage();
 }else{
     $suri['directive']='/';
     $suri['value']=ltrim($url,'/');
