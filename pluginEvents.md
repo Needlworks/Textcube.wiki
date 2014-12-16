@@ -7,8 +7,10 @@
 이벤트 핸들러가 동작하는 시점은 fireEvent 함수에 의하여 지정됩니다. 이벤트를 발생시키는 방법은 
 * 텍스트큐브의 fireEvent에 따른 내장 이벤트 발생 함수가 동작할 때 -> *listener*
 * 스킨에 특정한 치환자가 있을 때 ( [[##_치환자_##]] 형태로 명기합니다) -> *tag*
-* 사이드바 위젯, 표지 위젯, 관리 패널의 알림판 위젯이 호출될 때 -> *sidebar_', '''cover''', '_center*
-입니다. 자세한 설명은 [wiki:PluginIntroduction 플러그인 안내 문서]를 읽어보세요.
+* 사이드바 위젯, 표지 위젯, 관리 패널의 알림판 위젯이 호출될 때 -> *sidebar_, cover, _center*
+입니다. 자세한 설명은 [[플러그인 안내 문서|PluginIntroduction]]를 읽어보세요.
+
+
 # AddPostByBlogAPI
 BlogAPI로 글을 작성할 때 발생하는 이벤트
 ||$target||글 번호 (entry ID)||
