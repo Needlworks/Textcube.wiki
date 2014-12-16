@@ -20,54 +20,74 @@ $target|$mother| 비고
 
 # DeletePostByBlogAPI
 BlogAPI로 글을 삭제할 때 발생하는 이벤트
-||$target||글 번호 (entry ID)||
-||$mother||글 정보를 담은 객체 (Post)||
-||비고||-||
+
+$target|$mother| 비고
+-------|-------|-----
+글 번호 (entry ID)|글 정보를 담은 객체 (Post)| -
 
 # UpdatePostByBlogAPI
 BlogAPI로 글을 수정할 때 발생하는 이벤트
-||$target||글 번호 (entry ID)||
-||$mother||글 정보를 담은 객체 (Post)||
-||비고||-||
+
+$target|$mother| 비고
+-------|-------|-----
+글 번호 (entry ID)|글 정보를 담은 객체 (Post)| -
 
 # ViewRecentPostDate
 사이드바등의 최근 글 목록의 시간이 출력될 때 발생하는 이벤트.
-||$target||최근글 목록의 시간 (Timestamp::format2 출력형태)||
-||$mother||최근글 목록의 시간 (unixtime)||
-||비고||-||
+
+$target|$mother| 비고
+-------|-------|-----
+최근글 목록의 시간 (Timestamp::format2 출력형태)|최근글 목록의 시간 (unixtime)| -
 
 # ReceiveNotifiedComment
 댓글 알리미가 들어올 때 발생하는 이벤트.
-||$target||$post struct||
-||$mother||$post struct||
-||비고||false가 리턴되면 댓글알리미를 받지 않습니다.||
+
+$target|$mother| 비고
+-------|-------|-----
+$post struct|$post struct|false가 리턴되면 댓글알리미를 받지 않습니다.
 
 # DeleteCommentNotified
 댓글 알리미가 지워질 때 발생하는 이벤트
-* $post가 들어갑니다.
+
+$target|$mother| 비고
+-------|-------|-----
+$post struct|$post struct| -
 
 # UpdatePost
 글을 업데이트 할 경우 발생하는 이벤트
-||$target||post의 내용||
-||$mother||post의 id||
+
+$target|$mother| 비고
+-------|-------|-----
+$entry|$entryId| -
 
 # DeletePost
 글을 삭제할 경우 발생하는 이벤트
-||$target||null||
-||$mother||post의 id||
+
+$target|$mother| 비고
+-------|-------|-----
+null | post의 id| - 
 
 # BindKeyword
 키워드를 본문에 바인딩 할 때 발생하는 이벤트
-* $target : 키워드 출력
+
+$target|$mother| 비고
+-------|-------|-----
+키워드 출력 | null | - 
 
 # setKeylogSkin
 키로그 팝업 스킨을 정할 때 사용하는 이벤트
-* $mother : 사용하지 않음
-* $target : 스킨 html의 경로
+
+$target|$mother| 비고
+-------|-------|-----
+스킨 html의 경로 | null | -
 
 # ViewTagLists
 태그 리스트를 보여줄 때 사용하는 이벤트
-* $target : 출력되는 태그 리스트 형식
+
+$target|$mother| 비고
+-------|-------|-----
+출력되는 태그 리스트 형식| null | -
+
 # 'UpdateDB_' . $plugin . '_' . $name
 # ViewListHeadTitle
 # ViewSiteTags
@@ -75,91 +95,114 @@ BlogAPI로 글을 수정할 때 발생하는 이벤트
 # ViewCommentIcon
 # ViewGuestCommentIcon
 # ViewArchiveDate
+
 # ViewCalendarHead
 캘린더의 요일을 보여줄 때 발생하는 이벤트.
-* $mother : 날짜정보
-* $target : 출력될 날짜
+
+$target|$mother| 비고
+-------|-------|-----
+날짜 | 날짜정보 | -
 
 # ViewCommentDate
 댓글의 작성일자를 보여줄 때 발생하는 이벤트.
-* $mother : comment의 정보
-* $target : 출력될 날짜
+
+$target|$mother| 비고
+-------|-------|-----
+날짜 | $comment | -
 
 # ViewCommentListDate
 댓글 리스트의 작성일자를 보여줄 때 발생하는 이벤트.
-* $mother : comment의 정보
-* $target : 출력될 날짜
+
+$target|$mother| 비고
+-------|-------|-----
+날짜 | $comment | -
 
 # ViewGuestCommentDate
 방명록의 작성일자를 보여줄 때 발생하는 이벤트.
-* $mother : post의 정보
-* $target : 출력될 날짜
+
+$target|$mother| 비고
+-------|-------|-----
+날짜 | $entry | -
 
 # ViewListDate
 검색, 태그등의 리스트의 작성일자를 보여줄 때 발생하는 이벤트.
-* $mother : 리스트의 정보
-* $target : 출력될 날짜
+
+$target|$mother| 비고
+-------|-------|-----
+날짜 | $list | -
 
 # ViewNoticeDate
 공지글의 작성일자를 보여줄 때 발생하는 이벤트.
-* $mother : post의 정보
-* $target : 출력될 날짜
+
+$target|$mother| 비고
+-------|-------|-----
+날짜 | $entry | -
 
 # ViewPostDate
 글의 작성일자를 보여줄 때 발생하는 이벤트.
-* $mother : post의 정보
-* $target : 출력될 날짜
+
+$target|$mother| 비고
+-------|-------|-----
+날짜 | $entry | -
 
 # ViewRecentCommentDate
 최근 댓글의 날짜를 출력할 때 발생하는 이벤트.
-* $mother : comment의 정보
-* $target : 출력될 날짜
+
+$target|$mother| 비고
+-------|-------|-----
+날짜 | $comment | -
 
 # ViewRecentTrackbackDate
 최근 Trackback날짜를 출력할 때 발생하는 이벤트.
-* $mother : trackback의 정보
-* $target : 출력될 날짜
+
+$target|$mother| 비고
+-------|-------|-----
+날짜 | $trackback | -
  
 # ViewTrackbackDate
 Trackback날짜를 출력할 때 발생하는 이벤트.
-* $mother : trackback의 정보
-* $target : 출력될 날짜
+
+$target|$mother| 비고
+-------|-------|-----
+날짜 | $trackback | -
 
 아래의 가상 스킨 치환자들은 `$target`만 받습니다.
 
 # SKIN_html_start
-*meta 스킨 치환자*[[br]]
-스킨에 따로 추가하지 않아도 사용가능한 치환자. (태터툴즈에서 자동으로 생성한다)[[br]]
+
+* meta 스킨 치환자
+ * 스킨에 따로 추가하지 않아도 사용가능한 치환자. (태터툴즈에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
 
 # SKIN_head_start
-*meta 스킨 치환자*[[br]]
-스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
+
+ * meta 스킨 치환자
+  * 스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
 
 # SKIN_head_end
-*meta 스킨 치환자*<br />
-스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
+ * meta 스킨 치환
+  * 스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
 
 # SKIN_body_start
-*meta 스킨 치환자*[[br]]
-스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
+ * meta 스킨 치환자
+  * 스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
 
 # SKIN_body_end
-*meta 스킨 치환자*[[br]]
-스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
+ * meta 스킨 치환자
+  * 스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
 
 # SKIN_html_end
-*meta 스킨 치환자*[[br]]
-스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
+ * meta 스킨 치환자
+  * 스킨에 따로 추가하지 않아도 사용가능한 치환자. (텍스트큐브에서 자동으로 생성한다)[[br]]
 여러 플러그인에서 중복 사용 할 수 있지만, 이벤트 핸들러들은 독립적이어야 함.[[br]]
 다른 플러그인들을 위하여 반드시 `$target`을 상속받아 `$target`을 돌려줘야 함.
 
