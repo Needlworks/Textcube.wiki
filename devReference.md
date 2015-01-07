@@ -1,7 +1,7 @@
 ## 디버깅 관련 가이드
 * [[TextcubeDebug]]  디버깅 관련 컴포넌트 사용법을 참조하세요.
 
-## Global Variables
+## Context instance
 
 텍스트큐브 1.8 이후 버전부터 Model_Context 객체를 사용하여 다양한 변수를 참조할 수 있습니다. Model_Context 객체는 singleton 객체이며, 사용을 원하는 함수 안에서
 
@@ -11,48 +11,24 @@
 
 형식으로 인스턴스를 호출할 수 있습니다. 
 
-* $context->getProperty("[NAMESPACE].[VARIABLENAME]",[DEFAULT_VALUE (optional)])
- * 해당 프로퍼티 값을 불러옵니다.
- * 예)
+| Call       | Detail           | Example  |
+| ------------- |:-------------:| -----:|
+|getProperty("[NAMESPACE].[VARIABLENAME]",[DEFAULT_VALUE (optional)])| 해당 프로퍼티 값을 불러옵니다. | $blogURL = $context->getProperty('uri.blog');|
+|setProperty("[NAMESPACE].[VARIABLENAME]",[VALUE])|해당 프로퍼티 값을 지정합니다. 지정한 값은 해당 페이지 뷰 동안 유효합니다.|$context->setProperty('test.test',"TEST");|
+|setNamespace([NAMESPACE])| 네임스페이스를 지정합니다. 이후 get/setProperty 명령 사용시 네임스페이스 지정을 하지 않을 경우 여기서 지정한 네임스페이스가 사용됩니다.|$context->setNamespace('uri');|
+|getAllfromNamespace([NAMESPACE])| 해당 네임스페이스 하위에 지정된 모든 값을 어레이 형태로 반환합니다.|$variables = $context->getAllFromNamespace('uri');|
 
-```
-    $blogURL = $context->getProperty('uri.blog');
-```
+## Default context variables by Textcube
 
-* $context->setProperty("[NAMESPACE].[VARIABLENAME]",[VALUE])
- * 해당 프로퍼티 값을 지정합니다. 지정한 값은 해당 페이지 뷰 동안 유효합니다.
- * 예)
+아래는 텍스트큐브에서 기본으로 제공해주는 객체의 값들입니다.
 
-```
-    $context->setProperty('test.test',"TEST");
-    ...
-    $stored_value = $context->getProperty('test.test',null);
-```
-$stored_value에는 "TEST" 가 저장되어 있습니다.
-
-
-* `$serviceURL`
-  * always full URL
-  * script, attach, image, style 등 정적인 URL에 사용
-* `$defaultURL`
-  * always full URL
-  * RSS, Trackback, Sync 등 외부에 링크를 제공할 때 사용
-* `$baseURL`
-  * HTTP_HOST sensitive full URL or path only
-  * `$defaultURL`에서 파생됨
-* `$pathURL`
-  * Path only
-  * Popup Windows 등 cross-domain restriction 영역에 주로 사용
-* Added `getDefaultURL($uid)` function
-  * uid에 대한 defaultURL을 리턴하는 함수
-* `$user[homapage]`를 defaultURL로 제공
-  * 댓글 및 방명록에 defaultURL로 자동 처리됨
-* `$defaultURL` 사용으로 변경
-  * Sync 링크
-  * RSS 링크
-  * Trackback 링크
-  * 글 guid 또는 퍼머링크
-  * 댓글 알리미 링크
+### uri
+| Variable       | Detail      |
+| ------------- |:-------------:|
+|service| * always full URL. script, attach, image, style 등 정적인 URL에 사용. 멀티 유저 블로그일 경우에도 동일한 값입니다.|
+|default| * always full URL. RSS, Trackback, Sync, 글의 퍼머링크, 댓글알리미 등 외부에 링크를 제공할 때 사용. 멀티 유저 블로그의 경우에 블로그마다 다른 값입니다. getDefaultURL($userid) 형태로 해당 사용자 id 에 대한 defaultURL도 읽어올 수 있습니다. 이 경우 그 사용자의 대표 블로그의 defaultURL 값이 리턴됩니다.|
+|base| * HTTP_HOST sensitive full URL or path only. `uri.default`에서 파생됨.|
+|path| * Path only. Popup Windows 등 cross-domain restriction 영역에 주로 사용|
 
 ### blogid / userid
 편의상 현재 블로그의 고유 id는 blogid, 현재 로그인하여 사용중인 사용자의 고유 id는 userid라고 칭합니다. 소스 안에서 현재 소스가 돌아가고 있는 세션의 blogid와 userid를 얻기 위해서는
