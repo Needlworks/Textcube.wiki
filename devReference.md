@@ -30,13 +30,19 @@
 |base| * HTTP_HOST sensitive full URL or path only. `uri.default`에서 파생됨.|
 |path| * Path only. Popup Windows 등 cross-domain restriction 영역에 주로 사용|
 
-### blogid / userid
-편의상 현재 블로그의 고유 id는 blogid, 현재 로그인하여 사용중인 사용자의 고유 id는 userid라고 칭합니다. 소스 안에서 현재 소스가 돌아가고 있는 세션의 blogid와 userid를 얻기 위해서는
+### blog
+| Variable       | Detail      |
+| ------------- |:-------------:|
+| id| 현재 블로그 페이지의 id.|
 
-* `getBlogId()`
-* `getUserId()`
+### user
+| Variable       | Detail      |
+| ------------- |:-------------:|
+| id| 현재 로그인 한 사용자의 id.|
 
-를 사용하면 됩니다. 1.1까지 주로 사용되었던 전역변수인 `$owner`는 Textcube 1.5에서도 호환성 유지를 위하여 제공되지만 차후 폐기(deprecate)될 예정입니다. 따라서 플러그인이나 소스에서는 위의 함수를 이용하시기 바랍니다.
+
+
+를 사용하면 됩니다. 태터툴즈 1.1까지 주로 사용되었던 전역변수인 `$owner`는 더이상 지원하지 않으므로 플러그인이나 소스에서는 위의 값을 이용하시기 바랍니다.
 
 ### Skin hotfix
 * [[SkinHotfix]] 스킨제작자가 넣지 않은 내용을 추가/수정합니다.
