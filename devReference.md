@@ -3,6 +3,34 @@
 
 ## Global Variables
 
+텍스트큐브 1.8 이후 버전부터 Model_Context 객체를 사용하여 다양한 변수를 참조할 수 있습니다. Model_Context 객체는 singleton 객체이며, 사용을 원하는 함수 안에서
+
+```
+    $context = Model_Context::getInstance();
+```
+
+형식으로 인스턴스를 호출할 수 있습니다. 
+
+* $context->getProperty("[NAMESPACE].[VARIABLENAME]",[DEFAULT_VALUE (optional)])
+ * 해당 프로퍼티 값을 불러옵니다.
+ * 예)
+
+```
+    $blogURL = $context->getProperty('uri.blog');
+```
+
+* $context->setProperty("[NAMESPACE].[VARIABLENAME]",[VALUE])
+ * 해당 프로퍼티 값을 지정합니다. 지정한 값은 해당 페이지 뷰 동안 유효합니다.
+ * 예)
+
+```
+    $context->setProperty('test.test',"TEST");
+    ...
+    $stored_value = $context->getProperty('test.test',null);
+```
+$stored_value에는 "TEST" 가 저장되어 있습니다.
+
+
 * `$serviceURL`
   * always full URL
   * script, attach, image, style 등 정적인 URL에 사용
