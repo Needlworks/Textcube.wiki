@@ -12,8 +12,8 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
 ### 기본 패키지
 기본 패키지에는 텍스트큐브 코어와 함께 동작하는 필수적인 플러그인만이 포함되어 있습니다. 기본 패키지의 경우 모든 플러그인을 Needlworks가 관리합니다.
  * PHP 5.2 이상
-  * [텍스트큐브 1.10.1 (안정버전,tar.gz)](https://github.com/Needlworks/Textcube/archive/v1.10.1.tar.gz)
-  * [텍스트큐브 1.10.1 (안정버전,zip)](https://github.com/Needlworks/Textcube/archive/v1.10.1.zip)
+  * [텍스트큐브 1.10.2 (안정버전,tar.gz)](https://github.com/Needlworks/Textcube/archive/v1.10.2.tar.gz)
+  * [텍스트큐브 1.10.2 (안정버전,zip)](https://github.com/Needlworks/Textcube/archive/v1.10.2.zip)
  * PHP 4.3 이상
   * [텍스트큐브 1.7.8 (안정버전,tar.gz)](https://github.com/Needlworks/Textcube/archive/1.7.8.tar.gz)
   * [텍스트큐브 1.7.8 (안정버전,zip)](https://github.com/Needlworks/Textcube/archive/1.7.8.zip)
