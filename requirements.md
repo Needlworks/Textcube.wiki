@@ -1,4 +1,4 @@
-# Textcube 1.8.x
+# Textcube 1.8.x~1.10.x
 
 ## Minimum requirements for Linux Systems
 
