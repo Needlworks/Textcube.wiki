@@ -61,6 +61,7 @@ github에서 현재 개발중인 소스코드를 바로 내려 받으실 수 있
  * [[WPI 패키지 제작 방법|WPI]]
 
  * [[개발 참고 문서|devReference]] 디버깅 가이드, 전역 변수 안내 및 blog/userid 안내를 포함합니다.
+ * [[플러그 인 개발자를 위한 텍스트큐브 1.10/2.0 안내|https://docs.google.com/document/d/1oEBmbT5t7_wDzJLxLg9tfjAu2QULCW6E9I00nKzV6jw/pub]]
  * [[플러그 인 개발자를 위한 텍스트큐브 1.8 안내|http://docs.google.com/View?id=dgc24tzr_136ckbg4ngn]]
  * [[스킨 디자이너를 위한 텍스트큐브 1.8 안내|http://docs.google.com/View?id=dgc24tzr_138hhfbmwdg]]
  * [[서버 관리자 및 서비스 운영자를 위한 텍스트큐브 1.8 안내|http://docs.google.com/View?id=dgc24tzr_137gr9xpdfb]]
