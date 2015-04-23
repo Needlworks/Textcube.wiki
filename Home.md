@@ -5,11 +5,11 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
 이 곳에서는 [Needlworks/TNF](http://www.needlworks.org) 팀이 개발중인 텍스트큐브 소스트리를 내려받으실 수 있으며, 버그의 신고, 버그 수정 과정 등을 확인할 수 있습니다. Textcube 의 개발에 참여하시고 싶거나, 매뉴얼 작성, 사용자지원 등의 공헌을 하시고자 하는 모든 분들을 환영합니다. Textcube 와 스킨/플러그인의 다운로드 및 각종 문의는 텍스트큐브의 공식 배포사이트인 [http://www.textcube.org](http://www.textcube.org) 을 참고하시기 바랍니다. 
 
 ## 최근 뉴스
- * (2015.4.6) 텍스트큐브 1.10.6 : Tempo primo를 배포합니다. 내려받기
- * (2015.3.31) 텍스트큐브 1.10.6의 첫번째 발표 후보를 배포합니다. 내려받기
- * (2015.3.21) 텍스트큐브 1.10.5: Attacca 를 배포합니다. 내려받기
- * (2015.3.2) 텍스트큐브 1.10.4: Attacca 를 배포합니다. 내려받기
- * (2015.3.1) 텍스트큐브 1.10.3: Attacca 를 배포합니다. 내려받기
+ * (2015.4.6) 텍스트큐브 1.10.6 : Tempo primo를 배포합니다.
+ * (2015.3.31) 텍스트큐브 1.10.6의 첫번째 발표 후보를 배포합니다.
+ * (2015.3.21) 텍스트큐브 1.10.5: Attacca 를 배포합니다.
+ * (2015.3.2) 텍스트큐브 1.10.4: Attacca 를 배포합니다.
+ * (2015.3.1) 텍스트큐브 1.10.3: Attacca 를 배포합니다.
 
 ## 최근 배포판 다운로드
 ### 기본 패키지
@@ -27,10 +27,10 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
 ### nightly build
 github에서 현재 개발중인 소스코드를 바로 내려 받으실 수 있습니다. 
 
- * [master tree](https://github.com/Needlworks/Textcube/archive/master.zip) : master 트리는 텍스트큐브의 가장 최신의 개발 소스입니다.
- * [2.0 branch](https://github.com/Needlworks/Textcube/archive/2.0.zip) : 2.0 브렌치는 텍스트큐브의 불안정 개발 버전입니다.
- * [1.10 branch](https://github.com/Needlworks/Textcube/archive/1.10.zip) : 1.10 브렌치는 텍스트큐브의 안정화 배포 버전입니다.
- 
+ * [master tree](https://github.com/Needlworks/Textcube/archive/master.zip) : master 트리는 텍스트큐브의 가장 최신의 개발 소스입니다. 이 소스의 경우 아예 실행이 되지 않는 경우도 있습니다. 아래의 최신 불안정 버전의 경우 가장 최신의 개발 상태는 아니지만 최소한의 실행은 보장하는 버전입니다.
+ * [최신 불안정 버전](https://github.com/Needlworks/Textcube/archive/latest-unstable.zip) : 2.0 브렌치는 텍스트큐브의 불안정 개발 버전입니다.
+ * [최신 안정 버전](https://github.com/Needlworks/Textcube/archive/latest-stable.zip) : 1.10 브렌치는 텍스트큐브의 안정화 배포 버전입니다. 실제 공식 배포 버전보다는 버전이 약간 높은 테스트 버전입니다.
+
 ## 프로젝트 참여방법
  * ["TNF 포럼"](http://forum.tattersite.com/ko) 에서 기능 추가 및 개선 제안, 버그 보고 및 diff 제출을 할 수 있습니다. 많은 기여를 하셨고 지속적인 활동이 가능하신 분들의 경우 reporter 권한을 받아 이 곳에 바로 티켓 등록을 할 수 있습니다. 개발 소스에 직접적으로 큰 기여를 하시는 경우 Needlworks 및 커미터들간의 회의를 거쳐 커미터가 되며, 이후 메인 소스에 직접 접근하여 개발에 참여할 수 있습니다.
  * [[커미터/리포터 목록|contributorList]]
@@ -38,10 +38,12 @@ github에서 현재 개발중인 소스코드를 바로 내려 받으실 수 있
 
 ## 프로젝트 현재상태
  * [프로젝트 전체 Roadmap 보기](https://github.com/Needlworks/Textcube/issues/milestones)
- * [v1.9.0 전체 Ticket 보기](https://github.com/Needlworks/Textcube/issues?milestone=42)
  * [v2.0 전체 Ticket 보기](https://github.com/Needlworks/Textcube/issues?milestone=10)
+ * [v1.10.7 마일스톤 보기](https://github.com/Needlworks/Textcube/milestones/1.10.7)
 
 ## 프로젝트 관련문서
+ * [텍스트큐브 1.10 안내문서](http://www.textcube.org/center/entry/textcube-1-10-sneak-peak)
+ * [텍스트큐브 1.9 안내문서](http://www.textcube.org/center/entry/textcube-1-9-sneak-peak)
  * [텍스트큐브 1.8 안내문서](http://www.textcube.org/center/entry/textcube-1-8-sneak-peak)
  * [텍스트큐브 1.7 안내문서](http://www.textcube.org/center/entry/textcube-1-7-sneak-peak)
 
