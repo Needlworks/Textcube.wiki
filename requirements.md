@@ -1,4 +1,38 @@
-# Textcube 1.8.x~1.10.x
+Textcube supports various environments. However, you need at least one webserver supporting PHP environments, one database engine.
+
+# Textcube 2.0 (DEVELOPMENT BRANCH)
+
+## Minimum requirements for Linux Systems
+
+### Web servers (Need at least one environment)
+ * Apache 2.1 or above
+  * fancyURL support with mod_rewrite module (recommended)
+ * Nginx 1.1
+ * IIS 5.0 or above
+  * with ISAPI Rewrite Filter
+
+### Language
+ * PHP 5.5 or above
+  * with iconv (for TTXML character converting from old servers) / gd module (for image resampling) / curl (SNS-related communications)
+
+### Database Management System (Need at least one environment)
+ * MySQL > 5.0 / MariaDB 5.1 with UTF-8 character set and collation setting
+  * With PHP MySQLi extension (MySQLnd support is in development stage.)
+ * Cubrid R2008 or above
+ * PostgreSQL 8.3 or above
+ * Sqlite 3 or above
+
+### For massive service / Heavy load environments
+ * APC (Alternative PHP Cache) pecl package with PHP PEAR
+ * XCache
+ * memcached module
+
+are strongly recommended.
+
+ Refer INSTALL to know how to set up on this environment.
+
+
+# Textcube 1.8.x~1.10.x (STABLE)
 
 ## Minimum requirements for Linux Systems
 
