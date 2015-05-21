@@ -28,8 +28,9 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
 github에서 현재 개발중인 소스코드를 바로 내려 받으실 수 있습니다. 
 
  * [master tree](https://github.com/Needlworks/Textcube/archive/master.zip) : master 트리는 텍스트큐브의 가장 최신의 개발 소스입니다. 이 소스의 경우 아예 실행이 되지 않는 경우도 있습니다. 아래의 최신 불안정 버전의 경우 가장 최신의 개발 상태는 아니지만 최소한의 실행은 보장하는 버전입니다.
- * [최신 불안정 버전](https://github.com/Needlworks/Textcube/archive/latest-unstable.zip) : 2.0 브렌치는 텍스트큐브의 불안정 개발 버전입니다.
- * [최신 안정 버전](https://github.com/Needlworks/Textcube/archive/latest-stable.zip) : 1.10 브렌치는 텍스트큐브의 안정화 배포 버전입니다. 실제 공식 배포 버전보다는 버전이 약간 높은 테스트 버전입니다.
+ * [최신 개발 버전](https://github.com/Needlworks/Textcube/archive/latest-unstable.zip) : 2.0 브렌치는 텍스트큐브의 불안정 개발 버전입니다.
+ * [최신 테스트 버전](https://github.com/Needlworks/Textcube/archive/latest-testing.zip) : 1.10 브렌치는 텍스트큐브의 안정화 배포 버전입니다. 실제 공식 배포 버전보다 버전이 약간 높은 다음 배포 버전의 테스트 버전입니다.
+ * [최신 안정 버전](https://github.com/Needlworks/Textcube/archive/latest-stable.zip) : 1.10 브렌치는 텍스트큐브의 안정화 배포 버전입니다. 가장 최근 배포된 공식 버전입니다.
 
 ## 프로젝트 참여방법
  * ["TNF 포럼"](http://forum.tattersite.com/ko) 에서 기능 추가 및 개선 제안, 버그 보고 및 diff 제출을 할 수 있습니다. 많은 기여를 하셨고 지속적인 활동이 가능하신 분들의 경우 reporter 권한을 받아 이 곳에 바로 티켓 등록을 할 수 있습니다. 개발 소스에 직접적으로 큰 기여를 하시는 경우 Needlworks 및 커미터들간의 회의를 거쳐 커미터가 되며, 이후 메인 소스에 직접 접근하여 개발에 참여할 수 있습니다.
