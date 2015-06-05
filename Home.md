@@ -5,6 +5,7 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
 이 곳에서는 [Needlworks/TNF](http://www.needlworks.org) 팀이 개발중인 텍스트큐브 소스트리를 내려받으실 수 있으며, 버그의 신고, 버그 수정 과정 등을 확인할 수 있습니다. Textcube 의 개발에 참여하시고 싶거나, 매뉴얼 작성, 사용자지원 등의 공헌을 하시고자 하는 모든 분들을 환영합니다. Textcube 와 스킨/플러그인의 다운로드 및 각종 문의는 텍스트큐브의 공식 배포사이트인 [http://www.textcube.org](http://www.textcube.org) 을 참고하시기 바랍니다. 
 
 ## 최근 뉴스
+ * (2015.6.5) 텍스트큐브 1.10.7 : Tempo primo를 배포합니다.
  * (2015.5.20) 텍스트큐브 2.0의 두번째 알파 버전을 배포합니다.
  * (2015.5.18) 텍스트큐브 1.10.7의 첫번째 발표 후보를 배포합니다.
  * (2015.5.10) 텍스트큐브 1.10.7의 첫번째 베타 버전을 배포합니다.
@@ -17,8 +18,8 @@ dev.textcube.org 는 [오픈소스](http://www.opensource.org) 로 제작되고 
 ### 기본 패키지
 기본 패키지에는 텍스트큐브 코어와 함께 동작하는 필수적인 플러그인만이 포함되어 있습니다. 기본 패키지의 경우 모든 플러그인을 Needlworks가 관리합니다.
  * PHP 5.2 이상
-  * [텍스트큐브 1.10.6 (안정버전,tar.gz)](https://github.com/Needlworks/Textcube/archive/v1.10.6.tar.gz)
-  * [텍스트큐브 1.10.6 (안정버전,zip)](https://github.com/Needlworks/Textcube/archive/v1.10.6.zip)
+  * [텍스트큐브 1.10.7 (안정버전,tar.gz)](https://github.com/Needlworks/Textcube/archive/v1.10.7.tar.gz)
+  * [텍스트큐브 1.10.7 (안정버전,zip)](https://github.com/Needlworks/Textcube/archive/v1.10.7.zip)
  * PHP 4.3 이상
   * [텍스트큐브 1.7.8 (안정버전,tar.gz)](https://github.com/Needlworks/Textcube/archive/1.7.8.tar.gz)
   * [텍스트큐브 1.7.8 (안정버전,zip)](https://github.com/Needlworks/Textcube/archive/1.7.8.zip)
