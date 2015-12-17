@@ -14,7 +14,7 @@
    * 하나의 함수 내에서만 사용되는 지역 변수의 경우 CamelCase 대신 소문자와 밑줄문자를 섞어쓰는 방식을 이용해도 무방합니다.
    * 어떤 경우라도 한 이름 내의 단어들이 명확히 구분되어 인식될 수 있으면 됩니다.
    * PHP : [Zend Framework Naming Conventions](http://framework.zend.com/manual/en/coding-standard.naming-conventions.html)
-   * Pytohn : [PEP-8 Style Guide for Python Code](http://www.python.org/dev/peps/pep-0008/)
+   * Python : [PEP-8 Style Guide for Python Code](http://www.python.org/dev/peps/pep-0008/)
 
 # 효율적 개발을 위한 PHP 코딩 가이드라인
 
