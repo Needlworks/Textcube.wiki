@@ -157,7 +157,7 @@ Hello world 플러그인의 'Hello World!' 문구를 다양하게 바꿀 수 있
 
 이를 사용하기 위해서는 
 ```xml
-<config manifestHandler="함수이름"/>
+<config dataValHandler="함수이름"/>
 ```
 의 형태로 manifest Handler를 지정하면 됩니다. manifest Handler 함수는 index.php 안에 작성하시면 됩니다. manifest handler의 리턴 값은 완전한 형태의 xml 형태입니다.
 
